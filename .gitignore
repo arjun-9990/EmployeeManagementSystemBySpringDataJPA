@@ -1,0 +1,54 @@
+# =========================================
+# Java / Spring Boot .gitignore
+# =========================================
+
+# Maven build
+/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle build
+/build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Spring Boot specific
+*.log
+*.tmp
+*.out
+*.swp
+
+# IDEs and editors
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+
+### Eclipse ###
+.project
+.classpath
+.settings/
+bin/
+
+### VS Code ###
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment / credentials
+*.env
+application-*.yml
+application-*.properties
+!application.properties
+
+# Other
+logs/
+*.bak
+*.old
+*.orig
+*.rej
